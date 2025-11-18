@@ -1,0 +1,278 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  font-family: "Roboto", sans-serif;
+}
+html{
+    scroll-behavior: smooth;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0000ff;
+    padding: 40px 20px 40px  ;
+}
+.logo img{
+    padding: 0 80px;
+    width: 80%;
+}
+.box ul {
+    display: flex;
+    list-style: none;
+}
+.box li {
+    padding: 10px 25px;
+    margin-left: 20px;
+}
+.box li:hover{
+    background-color: #3131ff;
+    border-radius: 30px;
+    transition: 0.1s ease-in-out;
+}
+.box a{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+}
+.btn{
+    padding: 10px 25px;
+    margin: 0 15px ;
+    background-color: #dc6e00;
+    border-radius: 30px;
+    border: none;
+}
+.btn:hover{
+    background-color: #c16000;
+    border-radius: 30px;
+    transition: 0.1s ease-in-out;
+    cursor: pointer;
+}
+/* section */
+.section-Lugx{
+    background-color: #0000ff;
+    height: 500px;
+    border-radius: 0 0 50px 50px ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px;
+    color: white;
+    box-shadow: 30px 30px 20px 0 rgba(0, 0, 0, 0.568);
+}
+.Lugx-box{
+    width: 60%;
+    margin: 20px;
+    padding: 60px;
+}
+.Lugx h1{
+    margin-bottom: 60px;
+    font-size: 50px;
+}
+.Lugx p  {
+    margin-bottom: 80px;
+    font-size: 18px;
+}
+.searchBar {
+    display: flex;
+    align-items: center;
+}
+.searchBar input {
+    height: 41px;
+    outline: none;
+    border-radius: 20px;
+    padding: 20px; 
+    width: 300px;
+}
+.searchBar .btn {
+    font-family: "Roboto", sans-serif;
+    color: white;
+    height: 41px;
+    margin-left: -110px; 
+    position: relative; 
+    z-index: 10;
+}   
+.banner-image img{ 
+    width: 90%;
+    border-radius: 20px;
+}
+/* section */
+.section-Trending{
+    height: auto;
+    padding-bottom: 50px;
+}
+.Trending{
+    margin: 40px;
+    padding: 20px 70px;
+}
+.Trending-box p{
+    color: red;
+    font-size: 15px;
+    font-weight: 800;
+}
+.Trending-box h3{
+    margin-top: 5px;
+    font-weight: 900;
+}
+.categories-box{
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    align-items: center;
+    padding: 0 70px;
+    flex-wrap: wrap;
+}
+.categories{
+    border-radius: 20px;
+    background-color: #3131ff;
+    height: 350px;
+    width: 280px;
+    text-align: start;
+    color: white;
+    transition: all 0.4s ease;
+    box-shadow: 0 10px 10px 1px rgba(0, 0, 0, 0.397);
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+.categories img{
+    border-radius: 20px 20px 0 0;
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+.categories:hover{
+    box-shadow: 0 20px 20px 1px rgba(0, 0, 0, 0.263);
+    transform: translateY(-10px);
+}
+.element-categories{
+    padding: 0 20px;
+    text-align: center;
+    font-weight: 700;
+    font-size: 17px;
+    margin-top: 20px;
+}
+.element-categories p {
+    font-size: 14px;
+    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 0.7);
+}
+.element-categories h4 {
+    margin-bottom: 15px;
+}
+i{
+    font-size: 30px;
+}
+footer{
+    background-color: #0000ff;
+    height: 70vh;
+    border-radius: 50px 50px 0 0 ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    box-shadow: 100px 0 50px 20px rgba(0, 0, 0, 0.573);
+}
+.Lugx-box-footor{
+    width: 60%;
+    margin: 20px;
+    padding: 60px;
+}
+/*  (Responsive) */
+@media (max-width: 992px) {
+    header,
+    .section-Lugx,
+    .Trending {
+        padding-left: 15px;
+        padding-right: 15px;
+    }
+    .logo img {
+        padding: 0 10px;
+    }
+    .Lugx-box {
+        padding: 20px;
+        width: 50%;
+    }
+    .categories-box {
+        padding: 0 15px;
+    }
+}
+@media (max-width: 768px) {
+    /* phone */
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+        padding-bottom: 20px;
+    }
+    .logo {
+        width: 100%;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    .logo img {
+        padding: 0;
+        width: 200px; 
+    }
+    .box {
+        width: 100%;
+    }
+    .box ul {
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        margin-top: 10px;
+    }
+    .box li {
+        margin: 5px 0;
+    }
+    .btn {
+        margin: 10px 0;
+    }
+    .section-Lugx {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+    }
+    .Lugx-box {
+        width: 100%;
+        padding: 20px 0;
+        text-align: center;
+    }
+    .Lugx h1 {
+        font-size: 40px;
+        margin-bottom: 30px;
+    }
+    .Lugx p {
+        margin-bottom: 40px;
+    }
+     .Lugx-box-footor {
+        width: 100%;
+        padding: 20px 0;
+        text-align: center;
+    }
+    .searchBar {
+        justify-content: center;
+    }
+    .banner-image {
+        width: 100%;
+        margin-top: 20px;
+        text-align: center;
+    }
+    .banner-image img {
+        width: 80%;
+    }
+    .Trending {
+        padding: 20px 15px;
+        text-align: center;
+    }
+    .categories-box {
+        flex-direction: column;
+        padding: 0 15px;
+    }
+    .categories {
+        width: 100%;
+        margin-bottom: 20px;
+    }
+}
